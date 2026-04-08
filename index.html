@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Business Dashboard | Secure Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container" id="appContainer">
+        <!-- LOGIN SECTION -->
+        <div id="loginSection" class="login-panel">
+            <div class="login-header">
+                <h1>📊 Sales Analytics Hub</h1>
+                <p>Secure access to real-time dashboard</p>
+            </div>
+            <div class="login-card">
+                <div class="input-group">
+                    <label>👤 Email / Username</label>
+                    <input type="text" id="username" placeholder="sales@analytics.com" value="demo@ibm.com">
+                </div>
+                <div class="input-group">
+                    <label>🔒 Password</label>
+                    <input type="password" id="password" placeholder="••••••" value="password123">
+                </div>
+                <button class="btn-login" id="loginBtn">→ Sign in to Dashboard</button>
+                <div class="demo-hint">
+                    ⚡ Demo credentials: any email + any password (or click directly)
+                </div>
+            </div>
+        </div>
+
+        <!-- DASHBOARD SECTION (embedded IBM Cognos Analytics) -->
+        <div id="dashboardSection" class="dashboard-wrapper">
+            <div class="dashboard-header">
+                <div class="dashboard-title">
+                    <h2>📈 Executive Sales Dashboard</h2>
+                    <p>Live IBM Cognos Analytics · embedded view</p>
+                </div>
+                <button class="logout-btn" id="logoutBtn">
+                    <span>🚪</span> Logout
+                </button>
+            </div>
+            <div class="iframe-container">
+                <iframe 
+                    id="cognosIframe"
+                    src="https://ap2.ca.analytics.ibm.com/bi/?perspective=dashboard&amp;pathRef=.my_folders%2FSales%2BDashboard&amp;closeWindowOnLastView=true&amp;ui_appbar=false&amp;ui_navbar=false&amp;shareMode=embedded&amp;action=view&amp;mode=dashboard&amp;subView=model0000019d539b8411_00000002&amp;nav_filter=true" 
+                    class="dashboard-iframe"
+                    frameborder="0"
+                    gesture="media"
+                    allow="encrypted-media"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="footer-note">
+                🔒 Secured environment | Embedded IBM Analytics Dashboard — real-time KPIs, sales trends, and filters
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
